@@ -3,7 +3,7 @@ This repository implements a **Convex Model Predictive Controller (MPC)** for th
 
 Developed as part of the **UC Berkeley Master of Engineering (MEng)** capstone project in Mechanical Engineering.
 
-[Walking demos and controller timing](https://elijahchan.dev/#go2)
+[Walking demos and controller timing](https://elijahchan.dev/projects/go2)
 
 ## Introduction
 
